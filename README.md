@@ -4,14 +4,14 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 
 > Pregúntale a tus datos en español y construye con IA un dashboard que se actualiza solo. Eliges un negocio peruano (botica, pollería, ferretería, academia o courier), escoges tres preguntas de oro y DeepSeek Harness escribe el SQL y el código siguiendo un skill y un plan de trabajo que tú verificas. En la sesión 2 le preguntas a tus propios archivos (PDF, Excel, CSV): primero los escaneas y clasificas con reglas, y la IA entra solo para lo que las reglas no resuelven. Todo en tu navegador, sin instalar nada.
 
-**3 sesiones** · 3 dictadas · 3 con grabación · 0 con video resumen
+**3 sesiones** · 3 dictadas · 3 con grabación · 1 con video resumen
 
 ## Sesiones
 
 | # | Grupo | Fecha (hora de Lima) | Sesión | Grabación | Videos |
 |---|---|---|---|---|---|
 | 1 | Grupo 1 | mar 3 nov 2026, 9:35 p. m. | [GoldenQuerys con IA: genera reportes dinámicamente](#gq-01) | [▶ ver](https://us06web.zoom.us/rec/share/Bd_nHHtDPkmJjZm4aY7yhXNkFTEDwM8TdxutmztSaI-Ph4NfwhWx0VGfiYn-amXO.ZljsOv4n1GzL-7BZ?pwd=DNnfN1OOyqQqZJNGRQAAIAAAAEha1xnedDto5X3GTyudZIs47RBpf-iNC4kfAe-Exz1mtPKVVT9heti56k_orIhxgTAwMDAwNA) | — |
-| 2 | Grupo 1 | mar 10 nov 2026, 6:30 p. m. | [Curso · Sesión 1: tus tres preguntas de oro y su SQL verificada](#gq-02) | [▶ ver](https://us06web.zoom.us/rec/share/bZhkoJch0fVoTiT43F-EDUccgaN46w7Lq3dGStVI6zfl-hIFZrAYENefs-aRLNSf.Hzae5rfBjL9LEQHP?pwd=DC8XCV_aCN4fWM15NgAAIAAAAHHmwcBR9yYHj52o8W9kJXRSF528sziu62kh9yQFMyOv5KARYzvYGeGLCmdKps3WEjAwMDAwNA) | — |
+| 2 | Grupo 1 | mar 10 nov 2026, 6:30 p. m. | [Curso · Sesión 1: tus tres preguntas de oro y su SQL verificada](#gq-02) | [▶ ver](https://us06web.zoom.us/rec/share/bZhkoJch0fVoTiT43F-EDUccgaN46w7Lq3dGStVI6zfl-hIFZrAYENefs-aRLNSf.Hzae5rfBjL9LEQHP?pwd=DC8XCV_aCN4fWM15NgAAIAAAAHHmwcBR9yYHj52o8W9kJXRSF528sziu62kh9yQFMyOv5KARYzvYGeGLCmdKps3WEjAwMDAwNA) | 3 |
 | 3 | Grupo 1 | mar 17 nov 2026, 6:30 p. m. | [Curso · Sesión 2: pregúntale a tus propios archivos](#gq-03) | [▶ ver](https://us06web.zoom.us/rec/share/Sef-siGtGvHY_FQnAqL9Ily8xvooSu_SIT8Di7OpOqQEzM3gC4gzIVmaVrzuUp6a.CqHhUt_ruWbl5nfg?pwd=DA7yuifhcYsXhiyVggAAIAAAACNX1nRjuUA6oBfHBrfq4sMn_qGv748g0z-ko9gC_ATW8iOxQzJ2GRJuinZWIHIsKDAwMDAwNA) | — |
 
 <a id="gq-01"></a>
@@ -46,6 +46,9 @@ Lo que aprendes:
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/bZhkoJch0fVoTiT43F-EDUccgaN46w7Lq3dGStVI6zfl-hIFZrAYENefs-aRLNSf.Hzae5rfBjL9LEQHP?pwd=DC8XCV_aCN4fWM15NgAAIAAAAHHmwcBR9yYHj52o8W9kJXRSF528sziu62kh9yQFMyOv5KARYzvYGeGLCmdKps3WEjAwMDAwNA) · código `5@XF6kQ0`
 
 🎬 **Videos:**
+- [Explicado en 36 segundos](https://github.com/davrv93/curso-goldenquerys-ia/releases/download/videos/gq-02-explicado.mp4)
+- [Tus preguntas de oro (33 s)](https://github.com/davrv93/curso-goldenquerys-ia/releases/download/videos/gq-02-explicado-a.mp4)
+- [La SQL verificada (34 s)](https://github.com/davrv93/curso-goldenquerys-ia/releases/download/videos/gq-02-explicado-b.mp4)
 - [Video corto: las tres preguntas de oro](goldenquerys-ia/materials/video-gq-02-preguntas-de-oro.mp4)
 - [Video corto: SQL verificada o pirita](goldenquerys-ia/materials/video-gq-02-sql-verificada.mp4)
 - [Video: tus tres preguntas de oro, de la pregunta al número verificado](goldenquerys-ia/materials/video-gq-02.mp4)
