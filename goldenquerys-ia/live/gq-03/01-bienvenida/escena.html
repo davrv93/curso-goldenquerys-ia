@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escena · Hoy el LIVE es tu visor</title>
+<!-- Escena del modo LIVE: GoldenQuerys con IA, sesión 2 (gq-03). Bienvenida: la clase entera son tres pasos en una
+     sola pantalla (la escena siguiente, 02-tu-visor): adjunta, mira y pregunta. -->
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../comun/escena.css">
+<link rel="stylesheet" href="../../comun/gq.css">
+<style id="esc-propio">
+.b1-titulo { font-size: 2.6em; }
+.b1-pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4vw; }
+.b1-pasos li { background: var(--s1); border: 1px solid var(--line); border-radius: 1.1em; padding: 1.1em 1.2em; box-shadow: var(--card-shadow); display: grid; gap: .45em; align-content: start; }
+.b1-pasos .b1-n { display: grid; font-size: 1em; place-items: center; width: 2.2em; height: 2.2em; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 800; }
+.b1-pasos li:last-child .b1-n { background: var(--oro); color: #1b1300; }
+.b1-pasos b { font-size: 1.35em; line-height: 1.15; }
+.b1-pasos span { font-size: .86em; color: var(--muted); }
+.b1-trae { margin: 0; font-size: .95em; padding: .8em 1.1em; border-radius: .9em; background: var(--oro-bg); border: 1px solid color-mix(in srgb, var(--oro) 40%, transparent); max-width: 52em; }
+@media (max-width: 760px) { .b1-pasos { grid-template-columns: 1fr; } .b1-titulo { font-size: 1.9em; } }
+</style>
+</head>
+<body>
+<div class="esc">
+  <header class="esc-cab">
+    <span class="esc-fase" data-ph="ec">Bienvenida</span>
+    <span class="esc-num">GoldenQuerys · Sesión 2</span>
+  </header>
+
+  <main class="esc-cuerpo">
+    <h1 class="esc-titulo b1-titulo a-in">Hoy el LIVE es <em class="oro">tu visor.</em></h1>
+    <p class="esc-sub a-in" style="--d:.1s">Traes tus archivos y les preguntas cosas. Tres pasos, una sola pantalla y nada que instalar.</p>
+    <ol class="b1-pasos a-in" style="--d:.2s">
+      <li><span class="b1-n">1</span><b>Adjunta</b><span>Tu Excel o CSV de ventas, gastos o cobranzas, o un PDF. Se lee en tu navegador: no se sube a ningún lado.</span></li>
+      <li><span class="b1-n">2</span><b>Mira</b><span>Tu tablero se arma solo: total, promedio, lo que más pesa, cómo te fue por día o por mes y los avisos de tu archivo.</span></li>
+      <li><span class="b1-n">3</span><b>Pregunta</b><span>Escribe lo que quieras saber. Primero responden las reglas; si no entienden, la IA, con cada dato atado a su cita.</span></li>
+    </ol>
+    <p class="b1-trae a-in" style="--d:.3s"><b>Ten a la mano un archivo tuyo.</b> Sirve mejor una tabla con encabezados (Fecha, Producto, Total…). Si no tienes, en la siguiente pantalla hay tres de muestra.</p>
+  </main>
+
+  <footer class="esc-pie">
+    <span class="esc-nota">Cuando tengas tu archivo listo, pulsa «Lo logré»</span>
+  </footer>
+</div>
+<script src="../../comun/copiar.js"></script>
+<script src="../../comun/gq.js"></script>
+</body>
+</html>

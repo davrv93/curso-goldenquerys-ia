@@ -1,0 +1,10 @@
+# Las bases se regeneran con _fuente/sembrar.py (o _fuente/empaquetar.sh); al aula llegan dentro de materials/goldenquerys-kit.zip.
+materials/kit/goldenquerys/bases/*.sqlite
+materials/kit/goldenquerys/*.pid
+materials/kit/goldenquerys/*.log
+_fuente/caja/*
+!_fuente/caja/caja.json
+!_fuente/caja/fuga.html
+!_fuente/caja/estadio-fuga.webp
+!_fuente/caja/luces.json
+!_fuente/caja/caja-yape.json

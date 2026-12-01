@@ -1,0 +1,39 @@
+/* gq3.css · tono y piezas comunes de la sesión 2 de GoldenQuerys (gq-03, «pregúntale a tus propios archivos»).
+   Va DESPUÉS de escena.css y gq.css. Rótulos en minúscula normal (sin versalitas ni espaciado ancho), pasos
+   numerados para cuando el orden importa, rótulos pequeños y la rejilla de dos columnas de las escenas de práctica. */
+
+/* ---- Tono: rótulos en minúscula normal ---- */
+.esc-fase { text-transform: none; letter-spacing: .01em; font-size: .74em; }
+.esc-num { letter-spacing: .02em; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-weight: 600; }
+.k-pedido::before { text-transform: none; letter-spacing: .01em; font-size: .9em; }
+
+/* ---- Pasos numerados (solo cuando el orden importa) ---- */
+.k-pasos { margin: 0; padding: 0; list-style: none; counter-reset: p; display: grid; gap: .55em; }
+.k-pasos li { counter-increment: p; display: grid; grid-template-columns: auto 1fr; gap: .2em .65em; align-items: baseline; font-size: .8em; line-height: 1.38; }
+.k-pasos li::before { content: counter(p); grid-row: span 2; width: 1.7em; height: 1.7em; border-radius: 50%; display: inline-grid; place-items: center; font-weight: 800; font-size: .9em; background: var(--oro-bg); color: var(--oro); border: 2px solid var(--oro); }
+.k-pasos li b { color: var(--fg); }
+.k-pasos li span { color: var(--muted); }
+.k-pasos code, .k-mini code { font: 700 .92em var(--mono); color: var(--fg); background: var(--s2); padding: .08em .35em; border-radius: .3em; overflow-wrap: anywhere; }
+
+/* ---- Rótulo pequeño de sección ---- */
+.k-et { margin: 0; font-size: .74em; font-weight: 800; color: var(--muted); display: flex; gap: .5em; align-items: center; }
+.k-et i { font-style: normal; display: inline-grid; place-items: center; min-width: 1.7em; height: 1.7em; padding: 0 .3em; border-radius: 999px; background: var(--oro-bg); color: var(--oro); }
+.k-mini { margin: 0; font-size: .72em; color: var(--muted); line-height: 1.4; }
+.k-mini b { color: var(--fg); }
+
+/* ---- Rejilla de práctica: herramienta a la izquierda, resultado a la derecha ---- */
+.k-taller { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 1.4vw; align-items: start; }
+.k-taller > * { min-width: 0; }
+/* Las rejillas de una sola columna no crecen con su contenido: una tabla ancha se desplaza dentro de su caja. */
+.k-caja, .k-pila, .k-col { grid-template-columns: minmax(0, 1fr); }
+.k-col { display: grid; gap: 1.4vh; align-content: start; min-width: 0; }
+.k-titulo-p { font-size: 1.75em; }
+.k-sub-p { font-size: .95em; max-width: 52em; }
+.k-promesa { display: flex; gap: .6em; align-items: flex-start; margin: 0; padding: .55em .8em; border-radius: .8em; background: var(--ok-bg); border: 1px solid color-mix(in srgb, var(--ok) 30%, transparent); font-size: .72em; line-height: 1.4; }
+.k-promesa::before { content: ""; flex: none; width: 1.1em; height: 1.3em; margin-top: .05em; border-radius: .3em .3em .5em .5em; background: var(--ok); clip-path: polygon(50% 0, 100% 18%, 100% 55%, 50% 100%, 0 55%, 0 18%); }
+.k-btns { display: flex; flex-wrap: wrap; gap: .45em; align-items: center; }
+
+@media (max-width: 760px) {
+  .k-taller { grid-template-columns: 1fr; gap: 14px; }
+  .k-titulo-p { font-size: 1.45em !important; }
+}
